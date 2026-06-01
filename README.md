@@ -1,6 +1,6 @@
-# [Project name]
+# Literary Explorer
 
-_Replace the heading above with the project's name, and this line with one sentence describing what this app does for users._
+A full-stack application for exploring literary works.
 
 ## Run & Operate
 
@@ -39,7 +39,3 @@ _Populate as you build — explicit user instructions worth remembering across s
 ## Gotchas
 
 _Populate as you build — sharp edges, "always run X before Y" rules._
-
-## Pointers
-
-- See the `pnpm-workspace` skill for workspace structure, TypeScript setup, and package details
